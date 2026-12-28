@@ -1,4 +1,6 @@
-# ZoteroLinkCitation
+# ZoteroLinkCitation-Modified--GB-T-7714-2025-variants
+
+> 写着论文发现不能批量修改，故愤怒之下让DSH写了这个bas
 
 > 一个 MS Word VBA 宏，把 Zotero 引文自动超链接到对应的参考文献条目。
 > Ctrl + 点击正文引文 → 直接跳到文末那条参考文献。
